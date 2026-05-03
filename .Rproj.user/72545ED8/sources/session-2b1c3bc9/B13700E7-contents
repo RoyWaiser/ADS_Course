@@ -1,0 +1,60 @@
+---
+title: "Quiz2024"
+format: html
+---
+## Part 2
+## Question 1.1
+
+```{r}
+cp -R /c/Users/roywa/Downloads/ADS_Q1-20260503T070131Z-3-001/ADS_Q1 /c/Users/roywa/Downloads/practice_1
+```
+## Question 1.2
+```{r}
+mkdir ANS1
+```
+## Question 1.3
+```{r}
+cp -R /c/Users/roywa/Downloads/ADS_Q1-20260503T070131Z-3-001/ADS_Q1/NEW_DATA/ecommerce_product_dataset.csv /c/Users/roywa/Downloads/practice_1/ANS1/
+```
+## Question 1.4
+```{r}
+mv ~/Downloads/practice_1/ANS1/ecommerce_product_dataset.csv ~/Downloads/practice_1/ANS1/DF1.csv
+```
+## Question 1.5
+```{r}
+rm -r ~/Downloads/practice_1/ADS_Q1/Report/
+```
+
+## Question 2.1
+```{r}
+cut -d ',' -f 1-3,8 ~/Downloads/practice_1/ANS1/DF1.csv
+```
+## Question 2.2
+```{r}
+tail -n 3 ~/Downloads/practice_1/ANS1/DF1.csv | head -n 1
+then i looked at the result. I know from the previous question that column 8 is discount, which is 0.02
+```
+
+## Question 3.1
+```{r}
+grep "Flags" ~/Downloads/practice_1/ANS1/DF1.csv | wc -l
+grep "Cookware" ~/Downloads/practice_1/ANS1/DF1.csv | wc -l
+grep "Electronics" ~/Downloads/practice_1/ANS1/DF1.csv | wc -l
+There was only 1 Flags order
+```
+
+## Question 3.2
+```{r}
+grep -n "Flags" ~/Downloads/practice_1/ANS1/DF1.csv
+713:712,American Flag,Flags,196.67,1.2,2306,134,0.45,1771,07/12/2023
+```
+
+## Question 4.1
+```{r}
+git init
+```
+## Question 4.2
+```{r}
+
+```
+

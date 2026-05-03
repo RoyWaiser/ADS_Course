@@ -1,0 +1,12 @@
+---
+title: "Quiz2024"
+format: html
+---
+
+## Question 1
+
+```{r}
+#| echo: false
+
+1+1
+```
